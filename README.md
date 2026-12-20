@@ -1,6 +1,6 @@
 ![logo](https://github.com/meerquais/meerquais/blob/main/banner.png)
 # 💫 About Me:
-Hi 👋, I'm Meer Quais<br><br>A passionate MERN Stack developer from Pakistan<br><br><br>🌱 I’m currently learning React.js<br><br>👨‍💻 All of my projects are available at https://meer-portfolio.surge.sh/<br><br>💬 Ask me about react,vanilla,firebase<br><br>📫 How to reach me meerquais017@gmail.com<br><br>⚡ Fun fact A part-time artist
+Hi 👋, I'm Meer Quais<br><br>A passionate MERN Stack developer from Pakistan<br><br><br>🌱 I’m currently learning React.js<br><br>👨‍💻 All of my projects are available at https://meerquais-portfolio.vercel.app/<br><br>💬 Ask me about react,vanilla,firebase<br><br>📫 How to reach me meerquais017@gmail.com<br><br>⚡ Fun fact A part-time artist
 
 
 ## 🌐 Socials:
